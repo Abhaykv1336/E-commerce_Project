@@ -1,0 +1,116 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### IntelliJ IDEA ###
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+*.iws
+*.iml
+*.ipr
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+/src/test/resources/Features/AddToCart.feature
+/src/test/resources/Features/AddToCart1.feature
+/src/main/java/com/cucumber/Pages/AddToCartPage1.java
+/src/test/java/com/cucumber/AddToCartStepDef1.java
+/src/test/resources/Features/API.feature
+/src/test/java/com/cucumber/APITestStepDef.java
+/src/main/java/com/cucumber/commonbase/Base.java
+/src/test/resources/config.properties
+/src/test/java/com/cucumber/CreateAccAlertStepDef.java
+/src/test/resources/Features/CreateAccount.feature
+/src/main/java/com/cucumber/Pages/CreateAccount.java
+/src/test/resources/Features/CreateAccountAlert.feature
+/src/main/java/com/cucumber/Pages/CreateAccountAlert.java
+/src/test/java/com/cucumber/CreateAccountStepDef.java
+/src/main/java/com/cucumber/commonservices/ExcelHelper.java
+/src/test/resources/Features/ExcelLoginPage.feature
+/src/test/java/com/cucumber/ExcelLoginStepDef.java
+/src/test/resources/extent.properties
+/src/main/java/com/cucumber/Pages/HomePage.java
+/src/main/java/com/cucumber/Hooks.java
+/src/test/resources/Features/LoginCredential.feature
+/src/main/java/com/cucumber/Pages/LoginPage.java
+/src/test/java/com/cucumber/LoginPageStepDef.java
+/src/test/resources/pdf-config.yaml
+/src/test/resources/Features/RushDeliveryTable.feature
+/src/main/java/com/cucumber/Pages/RushDeliveryTable.java
+/src/test/java/com/cucumber/RushDeliveryTableStepDef.java
+/src/main/java/com/cucumber/Pages/ScrollPage.java
+/src/test/resources/Features/ScrollToView.feature
+/src/test/java/com/cucumber/ScrollToViewStepDef.java
+/src/test/resources/Features/search.feature
+/src/test/resources/Features/SearchItemName.feature
+/src/main/java/com/cucumber/Pages/SearchItemName.java
+/src/test/java/com/cucumber/SearchItemNameStepDef.java
+/src/main/java/com/cucumber/Pages/SearchItemPrintDetails.java
+/src/main/java/com/cucumber/Pages/SearchPage.java
+/src/test/java/com/cucumber/SearchStepDef.java
+/src/test/resources/Features/ShopByBrand.feature
+/src/main/java/com/cucumber/Pages/ShopByBrand.java
+/src/test/java/com/cucumber/ShopByBrandStepDef.java
+/Reports/TestResultReport 1-Sept-25 20-54-09/TestResultReport.pdf
+/Reports/TestResultReport 6-Sept-25 23-06-32/TestResultReport.pdf
+/Reports/TestResultReport 6-Sept-25 23-09-49/TestResultReport.pdf
+/Reports/TestResultReport 6-Sept-25 23-11-36/TestResultReport.pdf
+/Reports/TestResultReport 6-Sept-25 23-17-12/TestResultReport.pdf
+/Reports/TestResultReport 6-Sept-25 23-20-02/TestResultReport.pdf
+/Reports/TestResultReport 6-Sept-25 23-22-02/TestResultReport.pdf
+/Reports/TestResultReport 6-Sept-25 23-28-12/TestResultReport.pdf
+/Reports/TestResultReport 7-Sept-25 23-01-08/TestResultReport.pdf
+/Reports/TestResultReport 21-Aug-25 21-52-11/TestResultReport.pdf
+/Reports/TestResultReport 23-Aug-25 14-07-32/TestResultReport.pdf
+/Reports/TestResultReport 23-Aug-25 16-23-21/TestResultReport.pdf
+/Reports/TestResultReport 23-Aug-25 16-26-29/TestResultReport.pdf
+/Reports/TestResultReport 23-Aug-25 16-28-10/TestResultReport.pdf
+/Reports/TestResultReport 26-Aug-25 10-22-17/TestResultReport.pdf
+/Reports/TestResultReport 26-Aug-25 10-23-07/TestResultReport.pdf
+/Reports/TestResultReport 26-Aug-25 20-11-41/TestResultReport.pdf
+/Reports/TestResultReport 26-Aug-25 20-21-24/TestResultReport.pdf
+/Reports/TestResultReport 26-Aug-25 20-39-27/TestResultReport.pdf
+/Reports/TestResultReport 26-Aug-25 20-41-33/TestResultReport.pdf
+/Reports/TestResultReport 26-Aug-25 20-43-08/TestResultReport.pdf
+/Reports/TestResultReport 26-Aug-25 21-59-06/TestResultReport.pdf
+/Reports/TestResultReport 26-Aug-25 21-59-51/TestResultReport.pdf
+/Reports/TestResultReport 26-Aug-25 22-00-36/TestResultReport.pdf
+/Reports/TestResultReport 26-Aug-25 22-01-07/TestResultReport.pdf
+/Reports/TestResultReport 27-Aug-25 20-37-05/TestResultReport.pdf
+/Reports/TestResultReport 27-Aug-25 20-39-58/TestResultReport.pdf
+/Reports/TestResultReport 27-Aug-25 20-42-49/TestResultReport.pdf
+/Reports/TestResultReport 27-Aug-25 20-45-06/TestResultReport.pdf
+/Reports/TestResultReport 27-Aug-25 20-49-44/TestResultReport.pdf
+/Reports/TestResultReport 27-Aug-25 21-07-14/TestResultReport.pdf
+/Reports/TestResultReport 27-Aug-25 21-10-28/TestResultReport.pdf
+/Reports/TestResultReport 27-Aug-25 21-11-34/TestResultReport.pdf
+/Reports/TestResultReport 27-Aug-25 21-12-56/TestResultReport.pdf
+/Reports/TestResultReport 28-Aug-25 22-31-19/TestResultReport.pdf
+/Reports/TestResultReport 28-Aug-25 22-32-26/TestResultReport.pdf
+/src/main/java/com/cucumber/TestRunner.java
+/src/main/java/com/cucumber/commonservices/waitHelper.java
